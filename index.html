@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>स्वतंत्रता दिवस शुभकामनाएं</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: sans-serif; text-align: center; background: #fffaf3; margin: 0; padding: 0; }
+    h1 { color: #0d6efd; margin: 20px 0 10px; }
+    img { width: 250px; margin: 10px 0; }
+    .ad { margin: 10px 0; }
+    .share-box { margin: 20px; }
+    input[type="text"] {
+      padding: 10px;
+      font-size: 16px;
+      width: 250px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #198754;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .gift-link {
+      display: inline-block;
+      margin: 20px;
+      background: #ff5722;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔝 Top Ad -->
+  <div class="ad">
+    <script type="text/javascript">
+      atOptions = {
+        'key' : '1103b20b1d708d29a34f48f4e512eaac',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+      };
+    </script>
+    <script type="text/javascript" src="//www.highperformanceformat.com/1103b20b1d708d29a34f48f4e512eaac/invoke.js"></script>
+  </div>
+
+  <h1>🇮🇳 स्वतंत्रता दिवस की हार्दिक शुभकामनाएं 🇮🇳</h1>
+
+  <!-- 🖼️ GIF -->
+  <img src="/independence.gif" alt="15 August GIF">
+
+  <!-- 🎵 Audio -->
+  <audio id="deshAudio" autoplay muted playsinline>
+    <source src="/deshbhakti.mp3" type="audio/mpeg">
+    आपका ब्राउज़र ऑडियो को सपोर्ट नहीं करता।
+  </audio>
+
+  <script>
+    // Audio unmute on user click
+    window.addEventListener("click", function () {
+      const audio = document.getElementById("deshAudio");
+      audio.muted = false;
+      audio.play().catch(() => {});
+    });
+  </script>
+
+  <!-- 💌 Share Box -->
+  <div class="share-box">
+    <p>अपना नाम लिखें और शुभकामना शेयर करें 👇</p>
+    <input type="text" id="nameInput" placeholder="अपना नाम लिखें">
+    <br>
+    <button onclick="shareWish()">📤 शुभकामना भेजें</button>
+  </div>
+
+  <script>
+    function shareWish() {
+      const name = document.getElementById("nameInput").value.trim();
+      if (name) {
+        const message = `🇮🇳 ${name} की तरफ से स्वतंत्रता दिवस की हार्दिक शुभकामनाएं! ✨\n👉 देखिए: https://independence2025.vercel.app/`;
+        const encoded = encodeURIComponent(message);
+        window.open(`https://wa.me/?text=${encoded}`, "_blank");
+      } else {
+        alert("कृपया पहले अपना नाम लिखें");
+      }
+    }
+  </script>
+
+  <!-- 🎁 Gift Button -->
+  <a class="gift-link" href="https://amzn.to/4m4ECrn" target="_blank">🎁 गिफ्ट भेजें</a>
+
+  <!-- 🔚 Bottom Ad -->
+  <div class="ad">
+    <script type="text/javascript">
+      atOptions = {
+        'key' : 'fa3ec2ba10a5e26285bd95e654548af5',
+        'format' : 'iframe',
+        'height' : 250,
+        'width' : 300,
+        'params' : {}
+      };
+    </script>
+    <script type="text/javascript" src="//www.highperformanceformat.com/fa3ec2ba10a5e26285bd95e654548af5/invoke.js"></script>
+  </div>
+
+</body>
+</html>
